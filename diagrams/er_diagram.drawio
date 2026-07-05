@@ -1,0 +1,222 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ER-Diagram" id="diagram_1">
+    <mxGraphModel dx="1505" dy="1021" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=18;" value="&lt;b&gt;ER-Diagram: Boat Rentals System (Crow&#39;s Foot Notation)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="550" x="400" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="manuf_table" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;collapsible=0;fillColor=#d5e8d4;strokeColor=#000000;fontSize=13;" value="manufacturers" vertex="1">
+          <mxGeometry height="118" width="260" x="40" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="manuf_pk" parent="manuf_table" style="text;strokeColor=none;fillColor=#d5e8d4;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=1;" value="PK  manufacturer_id : SERIAL" vertex="1">
+          <mxGeometry height="30" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="manuf_sep" parent="manuf_table" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="260" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="manuf_name" parent="manuf_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    name : VARCHAR(100)" vertex="1">
+          <mxGeometry height="25" width="260" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="manuf_country" parent="manuf_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    country : VARCHAR(50)" vertex="1">
+          <mxGeometry height="25" width="260" y="93" as="geometry" />
+        </mxCell>
+        <mxCell id="btypes_table" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;collapsible=0;fillColor=#fff2cc;strokeColor=#000000;fontSize=13;" value="boat_types" vertex="1">
+          <mxGeometry height="143" width="260" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="btypes_pk" parent="btypes_table" style="text;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=1;" value="PK  type_id : SERIAL" vertex="1">
+          <mxGeometry height="30" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="btypes_sep" parent="btypes_table" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="260" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="btypes_name" parent="btypes_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    type_name : VARCHAR(50)" vertex="1">
+          <mxGeometry height="25" width="260" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="btypes_cap" parent="btypes_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    capacity : INT" vertex="1">
+          <mxGeometry height="25" width="260" y="93" as="geometry" />
+        </mxCell>
+        <mxCell id="btypes_desc" parent="btypes_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    description : TEXT" vertex="1">
+          <mxGeometry height="25" width="260" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="pos_table" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;collapsible=0;fillColor=#e1d5e7;strokeColor=#000000;fontSize=13;" value="positions" vertex="1">
+          <mxGeometry height="93" width="240" x="1100" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="pos_pk" parent="pos_table" style="text;strokeColor=none;fillColor=#e1d5e7;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=1;" value="PK  position_id : SERIAL" vertex="1">
+          <mxGeometry height="30" width="240" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="pos_sep" parent="pos_table" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="240" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="pos_name" parent="pos_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    title : VARCHAR(50)" vertex="1">
+          <mxGeometry height="25" width="240" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_table" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;collapsible=0;fillColor=#ffe6cc;strokeColor=#000000;fontSize=13;" value="rental_statuses" vertex="1">
+          <mxGeometry height="93" width="240" x="1100" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_pk" parent="stat_table" style="text;strokeColor=none;fillColor=#ffe6cc;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=1;" value="PK  status_id : SERIAL" vertex="1">
+          <mxGeometry height="30" width="240" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_sep" parent="stat_table" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="240" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_name" parent="stat_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    status_name : VARCHAR(20)" vertex="1">
+          <mxGeometry height="25" width="240" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="boats_table" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;collapsible=0;fillColor=#dae8fc;strokeColor=#000000;fontSize=13;" value="boats" vertex="1">
+          <mxGeometry height="243" width="290" x="430" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="boats_pk" parent="boats_table" style="text;strokeColor=none;fillColor=#dae8fc;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=1;" value="PK  boat_id : SERIAL" vertex="1">
+          <mxGeometry height="30" width="290" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="boats_sep" parent="boats_table" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="290" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="boats_name" parent="boats_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    boat_name : VARCHAR(100)" vertex="1">
+          <mxGeometry height="25" width="290" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="boats_mfk" parent="boats_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=2;" value="FK  manufacturer_id : INT" vertex="1">
+          <mxGeometry height="25" width="290" y="93" as="geometry" />
+        </mxCell>
+        <mxCell id="boats_tfk" parent="boats_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=2;" value="FK  type_id : INT" vertex="1">
+          <mxGeometry height="25" width="290" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="boats_color" parent="boats_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    color : VARCHAR(30)" vertex="1">
+          <mxGeometry height="25" width="290" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="boats_rate" parent="boats_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    hourly_rate : NUMERIC(8,2)" vertex="1">
+          <mxGeometry height="25" width="290" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="boats_wear" parent="boats_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    wear_rating : NUMERIC(3,2)  [0..1]" vertex="1">
+          <mxGeometry height="25" width="290" y="193" as="geometry" />
+        </mxCell>
+        <mxCell id="boats_note" parent="boats_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;fontSize=10;fontColor=#666666;" value="    &lt;i&gt;wear = rentals_count / 100&lt;/i&gt;" vertex="1">
+          <mxGeometry height="25" width="290" y="218" as="geometry" />
+        </mxCell>
+        <mxCell id="clients_table" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;collapsible=0;fillColor=#f8cecc;strokeColor=#000000;fontSize=13;" value="clients" vertex="1">
+          <mxGeometry height="168" width="270" x="830" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="clients_pk" parent="clients_table" style="text;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=1;" value="PK  client_id : SERIAL" vertex="1">
+          <mxGeometry height="30" width="270" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="clients_sep" parent="clients_table" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="270" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="clients_fn" parent="clients_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    full_name : VARCHAR(150)" vertex="1">
+          <mxGeometry height="25" width="270" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="clients_phone" parent="clients_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    phone : VARCHAR(20)" vertex="1">
+          <mxGeometry height="25" width="270" y="93" as="geometry" />
+        </mxCell>
+        <mxCell id="clients_email" parent="clients_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    email : VARCHAR(100)" vertex="1">
+          <mxGeometry height="25" width="270" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="clients_note" parent="clients_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;fontSize=10;fontColor=#666666;" value="    &lt;i&gt;full_name = фамилия имя отчество&lt;/i&gt;" vertex="1">
+          <mxGeometry height="25" width="270" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_table" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;collapsible=0;fillColor=#e1d5e7;strokeColor=#000000;fontSize=13;" value="employees" vertex="1">
+          <mxGeometry height="143" width="270" x="830" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_pk" parent="emp_table" style="text;strokeColor=none;fillColor=#e1d5e7;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=1;" value="PK  employee_id : SERIAL" vertex="1">
+          <mxGeometry height="30" width="270" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_sep" parent="emp_table" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="270" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_name" parent="emp_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    full_name : VARCHAR(150)" vertex="1">
+          <mxGeometry height="25" width="270" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_pfk" parent="emp_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=2;" value="FK  position_id : INT" vertex="1">
+          <mxGeometry height="25" width="270" y="93" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_hire" parent="emp_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    hire_date : DATE" vertex="1">
+          <mxGeometry height="25" width="270" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="rent_table" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;collapsible=0;fillColor=#ffe6cc;strokeColor=#000000;fontSize=13;" value="rentals" vertex="1">
+          <mxGeometry height="218" width="300" x="430" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="rent_pk" parent="rent_table" style="text;strokeColor=none;fillColor=#ffe6cc;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=1;" value="PK  rental_id : SERIAL" vertex="1">
+          <mxGeometry height="30" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rent_sep" parent="rent_table" style="line;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="300" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="rent_bfk" parent="rent_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=2;" value="FK  boat_id : INT" vertex="1">
+          <mxGeometry height="25" width="300" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="rent_cfk" parent="rent_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=2;" value="FK  client_id : INT" vertex="1">
+          <mxGeometry height="25" width="300" y="93" as="geometry" />
+        </mxCell>
+        <mxCell id="rent_efk" parent="rent_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=2;" value="FK  employee_id : INT" vertex="1">
+          <mxGeometry height="25" width="300" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="rent_sfk" parent="rent_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=2;" value="FK  status_id : INT" vertex="1">
+          <mxGeometry height="25" width="300" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="rent_start" parent="rent_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    start_datetime : TIMESTAMP" vertex="1">
+          <mxGeometry height="25" width="300" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="rent_end" parent="rent_table" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="    end_datetime : TIMESTAMP" vertex="1">
+          <mxGeometry height="25" width="300" y="193" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" edge="1" parent="1" source="manuf_table" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.45;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=0;endArrow=ERmanyToOne;endFill=0;strokeColor=#000000;strokeWidth=2;" target="boats_table">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="539" />
+              <mxPoint x="360" y="375" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r2" edge="1" parent="1" source="btypes_table" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=0;endArrow=ERmanyToOne;endFill=0;strokeColor=#000000;strokeWidth=2;" target="boats_table">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="172" />
+              <mxPoint x="370" y="352" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r3" edge="1" parent="1" source="boats_table" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=0;endArrow=ERmanyToOne;endFill=0;strokeColor=#000000;strokeWidth=2;" target="rent_table">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="575" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4" edge="1" parent="1" source="clients_table" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.3;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=0;endArrow=ERmanyToOne;endFill=0;strokeColor=#000000;strokeWidth=2;" target="rent_table">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="184" />
+              <mxPoint x="760" y="665" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r5" edge="1" parent="1" source="emp_table" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.55;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=0;endArrow=ERmanyToOne;endFill=0;strokeColor=#000000;strokeWidth=2;" target="rent_table">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="621" />
+              <mxPoint x="770" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r6" edge="1" parent="1" source="stat_table" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.7;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=0;endArrow=ERmanyToOne;endFill=0;strokeColor=#000000;strokeWidth=2;" target="rent_table">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1030" y="426" />
+              <mxPoint x="790" y="426" />
+              <mxPoint x="790" y="752" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r7" edge="1" parent="1" source="pos_table" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=1;entryY=0.45;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=0;endArrow=ERmanyToOne;endFill=0;strokeColor=#000000;strokeWidth=2;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="emp_table">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1220" y="590" />
+              <mxPoint x="1100" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
